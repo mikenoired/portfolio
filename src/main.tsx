@@ -134,7 +134,7 @@ function App() {
           </p>
           <ul className="hero-proof" aria-label="Ключевые результаты">
             <li>
-              <strong>4 года 1 мес.</strong> коммерческого опыта
+              <strong>4 года 3 мес.</strong> коммерческого опыта
             </li>
             <li>
               <strong>8 модулей</strong> выпущено для Gramax
@@ -167,7 +167,7 @@ function App() {
 
         <section id="experience" aria-labelledby="experience-title">
           <SectionTitle id="experience-title">
-            Коммерческий опыт <span>4 года 1 месяц</span>
+            Коммерческий опыт <span>4 года 3 месяца</span>
           </SectionTitle>
           <div className="timeline">
             {experience.map((job) => (
